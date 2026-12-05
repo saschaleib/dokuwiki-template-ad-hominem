@@ -25,6 +25,7 @@ $lang['cookiepos']			= 'Display the Cookie message banner';
 
 $lang['cookiemsg']			= 'The message to display on the Cookie banner<br><small>(This text may contain HTML tags)</small>';
 $lang['cookielink']			= 'Link to the “More information” page (internal or external)';
+$lang['fuzzydates']			= 'Use fuzzy dates (e.g. “two weeks ago”) instead of exact dates in the page footer';
 $lang['homelink']			= 'Override the homepage link (empty for default behaviour)';
 
 $lang['printstyle']				= 'Print style variant';

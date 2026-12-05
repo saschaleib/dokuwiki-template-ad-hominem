@@ -25,7 +25,8 @@ $lang['cookiepos']          = 'Mostrar el mensaje de Cookie';
 
 $lang['cookiemsg']          = 'El mensaje a mostrar en el banner de cookies<br><small>(puede contener <abbr>HTML</abbr>)</small>';
 $lang['cookielink']         = 'Enlace a la página "Más información" <small>(interna o externa)</small>';
-$lang['homelink']         = 'Sustituir el enlace de la página de inicio<br><small>(vacío para el comportamiento por defecto)</small>';
+$lang['fuzzydates']		 	= 'Mostrar fechas aproximadas (p. ej., "hace dos semanas") en lugar de fechas exactas en el pie de página';
+$lang['homelink']			= 'Sustituir el enlace de la página de inicio<br><small>(vacío para el comportamiento por defecto)</small>';
 
 $lang['printstyle']         = 'Variante de estilo de impresión';
 	$lang['printstyle_o_basic']	= 'Clásico';

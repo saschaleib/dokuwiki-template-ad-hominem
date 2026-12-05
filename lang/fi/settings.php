@@ -25,7 +25,8 @@ $lang['cookiepos']          = 'Näytä evästeviestin banneri';
 
 $lang['cookiemsg']          = 'Evästeiden bannerissa näytettävä viesti<br><small>(voi sisältää HTML-tunnisteita)</small>';
 $lang['cookielink']         = 'Linkki ”Lisätietoja”-sivulle <small>(sisäinen tai ulkoinen)</small>';
-$lang['homelink']         = 'Linkki ylemmän tason kotisivulle <small>(tyhjä oletusarvoisesti)</small>';
+$lang['fuzzydates']			= 'Näytä epämääräisiä päivämääriä (esim. ”kaksi viikkoa sitten”) tarkkojen päivämäärien sijaan sivun alatunnisteessa';
+$lang['homelink']			= 'Linkki ylemmän tason kotisivulle <small>(tyhjä oletusarvoisesti)</small>';
 
 $lang['printstyle']         = 'Painotyylin vaihtelu';
 	$lang['printstyle_o_basic']	= 'Perus';

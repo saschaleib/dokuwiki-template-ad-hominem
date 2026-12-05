@@ -529,9 +529,15 @@ function my_lastchange($prefix = '') {
 
 		$longDate = htmlentities(dformat($lastmod));
 
+		if (tpl_getConf('fuzzydates', '1') == '1') {
+			$innerHtml = '" title="' . $longDate . '"><span class="print-only">' . $longDate . '</span><span class="noprint">' . datetime_h($lastmod) . "</span>";
+		} else {
+			$innerHtml = '"><span>' . $longDate . '</span>';
+		}
+		
 		echo $prefix . '<p class="docInfo">'.NL;
 		echo $prefix . DOKU_TAB . '<bdi>' . $lang['lastmod'] . '</bdi>'.NL;
-		echo $prefix . DOKU_TAB . '<time datetime="' . date('c', $lastmod) . '" title="' . $longDate . '"><span class="print-only">' . $longDate . '</span><span class="noprint">' . datetime_h($lastmod) . "</span></time>".NL;
+		echo $prefix . DOKU_TAB . '<time datetime="' . date('c', $lastmod)  . $innerHtml . '</time>'.NL;
 		echo $prefix . '</p>'.NL;
 	}
 	

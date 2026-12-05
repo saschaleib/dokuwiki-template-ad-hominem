@@ -84,6 +84,14 @@ body.mode_admin {
 							white-space: normal;
 						}
 					}
+					&[href$="page=acl"] span.icon svg path { fill: #827717; } /* ACL Management */
+					&[href$="page=config"] span.icon svg path { fill: #B71C1C; } /* Configuration settings */
+					&[href$="page=extension"] span.icon svg path { fill: #880E4F; } /* Extension manager */
+					&[href$="page=styling"] span.icon svg path { fill: #006064; } /* Template Style Settings */
+					&[href$="page=usermanager"] span.icon svg path { fill: #4A148C; } /* User Manager */
+					&[href$="page=logviewer"] span.icon svg path { fill: #546E7A; } /* Log Viewer */
+					&[href$="page=translation"] span.icon svg path { fill: #3E2723; } /* Translations */
+					&[href$="page=upgrade"] span.icon svg path { fill: #BF360C; } /* Translations */
 				}
 			}
 		}
@@ -315,11 +323,19 @@ body.dokuwiki #extension__manager {
 			background-color: @ini_background_neu_dark;
 		}
 	
-		div.ui-admin ul li a span.icon {
-			svg {
+		div.ui-admin ul li a {
+			span.icon svg {
 				& { fill: @ini_link_dark }
 				path { fill: @ini_link_dark; }
 			}
+			&[href$="page=acl"] span.icon svg path { fill: #FBC02D; } /* ACL Management */
+			&[href$="page=config"] span.icon svg path { fill: #EF5350; } /* Configuration settings */
+			&[href$="page=extension"] span.icon svg path { fill: #EC407A; } /* Extension manager */
+			&[href$="page=styling"] span.icon svg path { fill: #009688; } /* Template Style Settings */
+			&[href$="page=usermanager"] span.icon svg path { fill: #AB47BC; } /* User Manager */
+			&[href$="page=logviewer"] span.icon svg path { fill: #78909C; } /* Log Viewer */
+			&[href$="page=translation"] span.icon svg path { fill: #8D6E63; } /* Translations */
+			&[href$="page=upgrade"] span.icon svg path { fill: #F57C00; } /* Translations */
 		}
 
 		/* Extension Manager: */

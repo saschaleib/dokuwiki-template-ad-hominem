@@ -24,6 +24,8 @@ $meta['cookiemsg'] = array('string');
 
 $meta['cookielink'] = array('string');
 
+$meta['fuzzydates'] = array('onoff');
+
 $meta['homelink'] = array('string');
 
 $meta['langmenu'] = array('multichoice',

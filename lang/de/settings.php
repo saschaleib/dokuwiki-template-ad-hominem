@@ -25,7 +25,8 @@ $lang['cookiepos']          = 'Cookie-Banner Anzeige:';
 
 $lang['cookiemsg']          = 'Die Nachricht, die auf dem Banner angezeigt werden soll<br><small>(kann HTML enthalten)</smll>';
 $lang['cookielink']         = 'Link zu weiteren Informationen <small>(intern oder extern)</small>';
-$lang['homelink']         = 'Link zu übergeordneter Homepage <small>(leer für Standardverhalten)</small>';
+$lang['fuzzydates']		 	= 'Ungefähre Datumsangaben (z.B. „vor zwei Wochen“) anstelle von exakten Datumsangaben in der Fußzeile anzeigen';
+$lang['homelink']			= 'Link zu übergeordneter Homepage <small>(leer für Standardverhalten)</small>';
 
 $lang['printstyle']				= 'Druckstil-Variante:';
 	$lang['printstyle_o_basic']		= 'Einfach';

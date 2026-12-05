@@ -25,6 +25,7 @@ $lang['cookiepos']          = 'Afficher la bannière du message sur les cookies'
 
 $lang['cookiemsg']          = 'Le message à afficher dans le bandeau de messages sur les cookies (peut contenir du HTML)';
 $lang['cookielink']         = 'Lien vers la page « Plus d’informations » <small>(interne ou externe)</small>';
+$lang['fuzzydates']		 	= 'Afficher des dates approximatives (par ex. « il y a deux semaines ») au lieu de dates exactes dans le pied de page';
 $lang['homelink']			= 'Remplacer le lien de la page d’accueil <small>(vide pour le comportement par défaut)</small>';
 
 $lang['printstyle']         = 'Variante du style imprimé';
