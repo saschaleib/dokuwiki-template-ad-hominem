@@ -43,16 +43,22 @@ body, div.footnotes {
 
 /* JSpopup */
 div.insitu-footnote {
-	max-width: 40%;
-	min-width: 5em;
-	word-wrap: break-word;
-	overflow-wrap: break-word;
-	hyphens: auto;
-	-ms-hyphens: auto;
-	-moz-hyphens: auto;
-	-webkit-hyphens: auto;
-	hyphenate-limit-chars: 6 2 3;
-	font-size: smaller;
+	& {
+		color: @ini_text_dark;
+		background-color: @ini_background_dark;
+		border: @ini_border_dark solid 1.5pt;
+		border-radius: .25rem;
+		max-width: 40%;
+		min-width: 5em;
+		word-wrap: break-word;
+		overflow-wrap: break-word;
+		hyphens: auto;
+		hyphenate-limit-chars: 6 2 3;
+		font-size: smaller;
+	}
+	a:link, a:visited, a:hover, a:active, a:focus {
+		color: @ini_link_dark;
+	}
 }
 
 /*____________ footnotes at the bottom of the page ____________*/
@@ -76,7 +82,7 @@ div.insitu-footnote {
 	& > .fn {
 		& {
 			margin: 0 0 .5em 2.5rem !important;
-			white-space-collapse: discard;
+			white-space-collapse: collapse;
 			text-indent: ~"calc(-2.5rem - .3em)"; /* compensate for the whitespace character! */
 		}
 		sup { /* ignore superscript tags! */
@@ -107,9 +113,6 @@ div.insitu-footnote {
 			word-wrap: break-word;
 			overflow-wrap: break-word;
 			hyphens: auto;
-			-ms-hyphens: auto;
-			-moz-hyphens: auto;
-			-webkit-hyphens: auto;
 			hyphenate-limit-chars: 6 2 3;
 		}
 	}
@@ -145,6 +148,20 @@ div.insitu-footnote {
 		div.insitu-footnote {
 			max-width: 90%;
 			margin: .5rem;
+		}
+	}
+}
+
+/* dark mode overrides */
+@media (prefers-color-scheme: dark) {
+	div.insitu-footnote {
+		& {
+			color: @ini_text;
+			background-color: @ini_background;
+			border-color: @ini_border_dark;
+		}
+		a:link, a:visited, a:hover, a:active, a:focus {
+			color: @ini_link;
 		}
 	}
 }

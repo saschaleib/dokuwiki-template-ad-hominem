@@ -12,14 +12,14 @@
 		transition-timing-function: ease-in-out;
 	}
 	#sbNavigation {
-		margin: 1em .25em 0 1em;
+		margin: 1em .25em 0 .25em;
 	}
 	&.toggle.hide,
 	&.toggle.alt {
 		max-width: 1em;
 	}
 	p, ul, ol {
-		padding-left: 1.5em;
+		padding-left: 1.1em;
 	}
 	ul {
 		list-style: square outside;
@@ -31,6 +31,15 @@
 	ul li, ol li {
 		color: @ini_text_alt;
 		padding: .1em 0;
+	}
+	ul li ul, ol li ol, ul li ol, ol li ul {
+		margin-left: -.67em;
+		font-size: .9rem;
+		list-style-type: "\2043\00A0";
+	}
+	ul ul ul, ul ul ol, ul ol ul, ul ol ol,
+	ol ul ul, ol ul ol, ol ol ul, ol ol ol {
+		list-style-type: "\2022\00A0";
 	}
 	dl dt {
 		font-weight: bold;
